@@ -1,19 +1,28 @@
 @extends('layouts.app')
 
 @section('content')
-<div class="container">
-    <h1>Buat Mata Kuliah Baru</h1>
+  <h1 class="h3">Buat Mata Kuliah Baru</h1>
 
-    <form action="{{ route('matakuliah.store') }}" method="POST">
+  <div class="card mt-3">
+    <div class="card-body">
+      <form action="{{ route('matakuliah.store') }}" method="POST" class="row g-3">
         @csrf
 
-        <label for="nama_mk">Nama Mata Kuliah:</label><br>
-        <input type="text" id="nama_mk" name="nama_mk" required><br><br>
+        <div class="col-md-6">
+          <label for="nama_mk" class="form-label">Nama Mata Kuliah</label>
+          <input type="text" id="nama_mk" name="nama_mk" class="form-control" required>
+        </div>
 
-        <label for="sks">SKS:</label><br>
-        <input type="number" id="sks" name="sks" required><br><br>
+        <div class="col-md-6">
+          <label for="sks" class="form-label">SKS</label>
+          <input type="number" id="sks" name="sks" class="form-control" min="1" max="6" required>
+        </div>
 
-        <button type="submit">Submit</button>
-    </form>
-</div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary">Simpan</button>
+          <a href="/matakuliah" class="btn btn-outline-secondary">Batal</a>
+        </div>
+      </form>
+    </div>
+  </div>
 @endsection
