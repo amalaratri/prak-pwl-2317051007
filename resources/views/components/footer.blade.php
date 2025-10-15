@@ -1,4 +1,4 @@
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
 
 <footer class="custom-footer border-top py-3 mt-5">
     <div class="container d-flex justify-content-between align-items-center">
@@ -9,7 +9,8 @@
 
 <style>
     .custom-footer {
-        font-family: 'Poppins', sans-serif;   
-        background-color: #ffffff;           
+        font-family: 'Poppins', sans-serif;
+        background-color: #d7a7ea;
+        color: white;
     }
 </style>
